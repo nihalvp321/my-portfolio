@@ -10,7 +10,7 @@ export const PERSONAL_INFO = {
   email: "nihalvp321@gmail.com",
   phone: "+91 8113871435",
   location: "Kerala, India",
-  linkedin: "https://linkedin.com/in/mohammed-nihal",
+  linkedin: "https://www.linkedin.com/in/mohammed-nihal-87b952235",
   github: "https://github.com/nihalvp321",
   portfolio: "https://nihalvp-portfolio.netlify.app",
   resumePdfUrl: "/Mohammed_Nihal_VP_Resume.pdf",
