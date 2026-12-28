@@ -139,7 +139,7 @@ const Hero: React.FC<HeroProps> = ({ onOpenProjectModal, onOpenBioModal }) => {
               Mohammed Nihal VP
             </h3>
             <p className="text-xs sm:text-sm text-neutral-600 mt-1 leading-relaxed line-clamp-2">
-              Junior AI Engineer building enterprise RAG pipelines, autonomous agents, and production n8n workflows on AWS EC2.
+              Lead AI Architect building enterprise RAG pipelines, autonomous agents, AI-powered QA automation, and production n8n workflows on AWS EC2.
             </p>
             <div className="flex flex-wrap gap-1.5 mt-3">
               <span className="px-2.5 py-1 rounded-full bg-white/80 text-[10px] font-bold text-neutral-800 tracking-wide uppercase">

@@ -89,7 +89,7 @@ const BioModal: React.FC<BioModalProps> = ({ isOpen, onClose, onOpenResume }) =>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
               <div className="p-3.5 rounded-2xl bg-neutral-100 border border-neutral-200/80">
                 <div className="text-xl font-editorial font-bold text-neutral-900">Mite Tech</div>
-                <div className="text-[11px] uppercase font-semibold tracking-wider text-neutral-500 mt-0.5">Junior AI Engineer</div>
+                <div className="text-[11px] uppercase font-semibold tracking-wider text-neutral-500 mt-0.5">Lead AI Architect</div>
                 <div className="text-xs text-neutral-600 mt-0.5">May 2025 – Present</div>
               </div>
               <div className="p-3.5 rounded-2xl bg-neutral-100 border border-neutral-200/80">

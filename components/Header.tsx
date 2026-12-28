@@ -147,7 +147,7 @@ const Header: React.FC<HeaderProps> = ({ onOpenResume }) => {
                       MOHAMMED NIHAL
                     </span>
                     <span className="text-[10px] font-mono uppercase tracking-widest text-[#DF643B] font-bold">
-                      AI Engineer & Architect
+                      Lead AI Architect
                     </span>
                   </div>
                   <button

@@ -1,14 +1,16 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Cpu, Code, Database, Wrench, CheckCircle } from 'lucide-react';
+import { Cpu, Code, Database, Wrench, ShieldCheck, BrainCircuit } from 'lucide-react';
 import { SKILLS_DATA } from '../data/portfolioData';
 
 const Skills: React.FC = () => {
   const icons = [
     <Cpu className="w-5 h-5 text-orange-600" />,
     <Code className="w-5 h-5 text-teal-600" />,
+    <ShieldCheck className="w-5 h-5 text-emerald-600" />,
     <Database className="w-5 h-5 text-indigo-600" />,
-    <Wrench className="w-5 h-5 text-emerald-600" />
+    <Wrench className="w-5 h-5 text-amber-600" />,
+    <BrainCircuit className="w-5 h-5 text-rose-600" />
   ];
 
   return (

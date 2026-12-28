@@ -5,7 +5,7 @@ export const PERSONAL_INFO = {
   firstName: "MOHAMMED NIHAL",
   lastName: "VP",
   shortName: "NIHAL",
-  role: "AI Engineer | Generative AI, RAG & AI Agents",
+  role: "Lead AI Architect | Generative AI, RAG & AI Agents",
   tagline: "Building autonomous AI agents, enterprise RAG pipelines, and automated intelligence systems.",
   email: "nihalvp321@gmail.com",
   phone: "+91 8113871435",
@@ -14,7 +14,7 @@ export const PERSONAL_INFO = {
   github: "https://github.com/nihalvp321",
   portfolio: "https://nihalvp-portfolio.netlify.app",
   resumePdfUrl: "/Mohammed_Nihal_VP_Resume.pdf",
-  summary: "AI Engineer with industry experience building and deploying Generative AI applications, RAG systems, and AI agents using OpenAI APIs, LangChain, LangGraph, TypeScript, FastAPI, Supabase/PostgreSQL, and AWS. Experienced in enterprise software, backend development, workflow automation (n8n), and CI/CD. Focused on improving LLM response quality, latency, and token cost through prompt engineering and retrieval optimization. MCA with a specialization in AI, Machine Learning, and Data Science."
+  summary: "Lead AI Architect with industry experience building and deploying Generative AI applications, RAG systems, and AI agents using OpenAI APIs, TypeScript, FastAPI, Supabase/PostgreSQL, and AWS. Experienced in enterprise software, backend development, workflow automation (n8n), and CI/CD. Focused on improving LLM response quality, latency, and token cost through prompt engineering and retrieval optimization. MCA with a specialization in AI, Machine Learning, and Data Science."
 };
 
 export const PROJECTS_DATA: Project[] = [
@@ -120,23 +120,80 @@ export const PROJECTS_DATA: Project[] = [
 
 export const EXPERIENCE_DATA = {
   company: "Mite Technology",
-  role: "Junior AI Engineer",
+  role: "Lead AI Architect",
   period: "May 2025 – Present",
   type: "Full-time",
   location: "Kerala, India",
-  pillars: [
+  roles: [
     {
-      title: "Generative AI & Autonomous Agents",
+      role: "Lead AI Architect",
+      company: "Mite Technology",
+      period: "Dec 2026 – Present",
       points: [
-        "Build and deploy AI-powered enterprise applications using OpenAI APIs, FastAPI, LangChain, LangGraph, Supabase, PostgreSQL, and AWS.",
-        "Design and implement RAG systems using chunking strategies, embeddings, vector search, and semantic retrieval.",
-        "Develop AI agents with contextual memory, tool integrations, and multi-step reasoning workflows.",
-        "Optimize LLM response quality, latency, and token usage through prompt engineering and retrieval tuning.",
-        "Evaluate and benchmark multiple LLMs across business use cases to balance performance and cost."
+        "Lead AI architecture and technical development across four major enterprise projects: BizTrackPro, SalonPro, EKARBOT, and Real Estate AI Platform.",
+        "Lead technical planning, system design, architecture decisions, code reviews, and development team coordination.",
+        "Design intelligent AI agents with contextual memory, tool calling, SQL integration, and external API connectivity.",
+        "Architect an AI-powered QA automation framework for BizTrackPro using TypeScript, Playwright, and AI-assisted testing, covering unit, integration, system, and E2E testing.",
+        "Oversee AWS deployments, CI/CD pipelines, backend integrations, and production application reliability."
       ]
     },
     {
-      title: "Automation & Enterprise Integration",
+      role: "AI Architect",
+      company: "Mite Technology",
+      period: "May 2025 – Dec 2026",
+      sections: [
+        {
+          title: "Generative AI & Agents",
+          points: [
+            "Build and deploy AI-powered enterprise applications using TypeScript, OpenAI APIs, Supabase, and AWS.",
+            "Design and implement RAG systems using document chunking, embeddings, vector search, and semantic retrieval.",
+            "Develop AI agents with contextual memory, tool integrations, and multi-step reasoning workflows using TypeScript.",
+            "Optimize LLM response quality, latency, and token usage through prompt engineering and retrieval tuning.",
+            "Evaluate and benchmark multiple LLMs across business use cases to balance performance, accuracy, and cost."
+          ]
+        },
+        {
+          title: "Automation & Integration",
+          points: [
+            "Develop AI workflow automation using n8n, OpenAI APIs, REST APIs, and webhooks.",
+            "Build custom OpenAI integration nodes for n8n to support enterprise AI workflows.",
+            "Build automated data ingestion pipelines connecting CRM systems, external APIs, and business databases."
+          ]
+        },
+        {
+          title: "Deployment & DevOps",
+          points: [
+            "Deploy and manage applications on AWS, including production n8n infrastructure on EC2.",
+            "Build and maintain CI/CD pipelines with GitHub Actions for web, mobile, and backend services.",
+            "Manage release pipelines, production environments, and deployment monitoring."
+          ]
+        }
+      ]
+    }
+  ],
+  pillars: [
+    {
+      title: "Lead AI Architect (Dec 2026 – Present)",
+      points: [
+        "Lead AI architecture and technical development across four major enterprise projects: BizTrackPro, SalonPro, EKARBOT, and Real Estate AI Platform.",
+        "Lead technical planning, system design, architecture decisions, code reviews, and development team coordination.",
+        "Design intelligent AI agents with contextual memory, tool calling, SQL integration, and external API connectivity.",
+        "Architect an AI-powered QA automation framework for BizTrackPro using TypeScript, Playwright, and AI-assisted testing, covering unit, integration, system, and E2E testing.",
+        "Oversee AWS deployments, CI/CD pipelines, backend integrations, and production application reliability."
+      ]
+    },
+    {
+      title: "Generative AI & Agents (May 2025 – Dec 2026)",
+      points: [
+        "Build and deploy AI-powered enterprise applications using TypeScript, OpenAI APIs, Supabase, and AWS.",
+        "Design and implement RAG systems using document chunking, embeddings, vector search, and semantic retrieval.",
+        "Develop AI agents with contextual memory, tool integrations, and multi-step reasoning workflows using TypeScript.",
+        "Optimize LLM response quality, latency, and token usage through prompt engineering and retrieval tuning.",
+        "Evaluate and benchmark multiple LLMs across business use cases to balance performance, accuracy, and cost."
+      ]
+    },
+    {
+      title: "Automation & Integration",
       points: [
         "Develop AI workflow automation using n8n, OpenAI APIs, REST APIs, and webhooks.",
         "Build custom OpenAI integration nodes for n8n to support enterprise AI workflows.",
@@ -147,7 +204,7 @@ export const EXPERIENCE_DATA = {
       title: "Deployment & DevOps",
       points: [
         "Deploy and manage applications on AWS, including production n8n infrastructure on EC2.",
-        "Build and maintain CI/CD pipelines with GitHub Actions for web, cloud, and AI backend services.",
+        "Build and maintain CI/CD pipelines with GitHub Actions for web, mobile, and backend services.",
         "Manage release pipelines, production environments, and deployment monitoring."
       ]
     }
@@ -156,24 +213,34 @@ export const EXPERIENCE_DATA = {
 
 export const SKILLS_DATA = [
   {
-    category: "Generative AI & LLMs",
+    category: "Generative AI",
     description: "Production LLM systems, autonomous reasoning & semantic search",
     skills: ["LLMs", "RAG Pipelines", "AI Agents", "Prompt Engineering", "Embeddings", "Vector Search", "Vector Databases", "OpenAI API", "Claude API", "LangChain", "LangGraph"]
   },
   {
     category: "Languages & Frameworks",
-    description: "Modern full-stack and API development",
+    description: "Modern full-stack, mobile, and API development",
     skills: ["TypeScript", "Python", "JavaScript", "SQL", "Dart", "FastAPI", "REST APIs", "React", "Flutter"]
   },
   {
-    category: "Databases & Cloud Infrastructure",
-    description: "Scalable data stores, containerization and cloud servers",
+    category: "QA Automation & Testing",
+    description: "AI-assisted testing frameworks and end-to-end quality assurance",
+    skills: ["Playwright", "Vitest", "Unit Testing", "Integration Testing", "System Testing", "End-to-End (E2E) Testing", "AI-Assisted Testing"]
+  },
+  {
+    category: "Databases & Cloud DevOps",
+    description: "Scalable data stores, CI/CD pipelines and cloud infrastructure",
     skills: ["Supabase", "PostgreSQL", "AWS (EC2)", "GitHub Actions", "CI/CD", "Git"]
   },
   {
-    category: "Automation & Machine Learning",
-    description: "No-code orchestration, data science and classical ML",
-    skills: ["n8n Automation", "Webhooks", "Postman", "Scikit-learn", "Pandas", "NumPy", "NLP"]
+    category: "Automation & Tools",
+    description: "Workflow orchestration, API integrations and webhooks",
+    skills: ["n8n", "Webhooks", "Postman"]
+  },
+  {
+    category: "ML / Data (Academic & Personal)",
+    description: "Machine learning, data analysis and natural language processing",
+    skills: ["Scikit-learn", "Pandas", "NumPy", "NLP"]
   }
 ];
 

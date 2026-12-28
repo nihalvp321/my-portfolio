@@ -46,8 +46,12 @@ TECHNICAL SKILLS:
 ${SKILLS_DATA.map(cat => `${cat.category}: ${cat.skills.join(', ')}`).join('\n')}
 
 PROFESSIONAL EXPERIENCE:
-${EXPERIENCE_DATA.role} | ${EXPERIENCE_DATA.company} (${EXPERIENCE_DATA.period})
-${EXPERIENCE_DATA.pillars.map(p => `• ${p.title}:\n${p.points.map(pt => `  - ${pt}`).join('\n')}`).join('\n')}
+${EXPERIENCE_DATA.roles.map(r => {
+  if ('points' in r && r.points) {
+    return `${r.role} | ${r.company} (${r.period})\n${r.points.map(pt => `  - ${pt}`).join('\n')}`;
+  }
+  return `${r.role} | ${r.company} (${r.period})\n${r.sections?.map(s => `• ${s.title}:\n${s.points.map(pt => `  - ${pt}`).join('\n')}`).join('\n')}`;
+}).join('\n\n')}
 
 CERTIFICATIONS & INDUSTRY CREDENTIALS:
 ${CERTIFICATIONS_DATA.map(c => `• ${c.title} – ${c.issuer} (Issued: ${c.issuedDate})\n  Official Credly Verification: ${c.verifyUrl}`).join('\n')}
@@ -192,27 +196,41 @@ ${EDUCATION_DATA.map(e => `• ${e.degree} – ${e.institution} (${e.period})${e
               <h2 className="text-sm font-extrabold tracking-wider text-blue-900 uppercase border-b border-blue-900 pb-1 mb-2.5">
                 PROFESSIONAL EXPERIENCE
               </h2>
-              <div>
-                <div className="flex flex-col sm:flex-row sm:justify-between items-start sm:items-baseline font-bold text-sm text-neutral-900">
-                  <span>{EXPERIENCE_DATA.role} | {EXPERIENCE_DATA.company}</span>
-                  <span className="text-neutral-600 text-xs sm:text-sm">{EXPERIENCE_DATA.period}</span>
-                </div>
-                <div className="mt-2.5 space-y-2.5">
-                  {EXPERIENCE_DATA.pillars.map((pillar, idx) => (
-                    <div key={idx}>
-                      <h4 className="text-xs sm:text-sm font-semibold italic text-neutral-800">
-                        {pillar.title}
-                      </h4>
-                      <ul className="list-disc list-inside text-xs sm:text-sm text-neutral-700 mt-1 space-y-0.5 pl-2">
-                        {pillar.points.map((pt, pIdx) => (
+              <div className="space-y-5">
+                {EXPERIENCE_DATA.roles.map((exp, rIdx) => (
+                  <div key={rIdx}>
+                    <div className="flex flex-col sm:flex-row sm:justify-between items-start sm:items-baseline font-bold text-sm text-neutral-900">
+                      <span>{exp.role} | {exp.company}</span>
+                      <span className="text-neutral-600 text-xs sm:text-sm">{exp.period}</span>
+                    </div>
+                    {'points' in exp && exp.points ? (
+                      <ul className="list-disc list-inside text-xs sm:text-sm text-neutral-700 mt-1.5 space-y-1 pl-2">
+                        {exp.points.map((pt, pIdx) => (
                           <li key={pIdx} className="leading-relaxed">
                             {pt}
                           </li>
                         ))}
                       </ul>
-                    </div>
-                  ))}
-                </div>
+                    ) : (
+                      <div className="mt-2.5 space-y-2.5">
+                        {exp.sections?.map((sec, sIdx) => (
+                          <div key={sIdx}>
+                            <h4 className="text-xs sm:text-sm font-semibold italic text-neutral-800">
+                              {sec.title}
+                            </h4>
+                            <ul className="list-disc list-inside text-xs sm:text-sm text-neutral-700 mt-1 space-y-0.5 pl-2">
+                              {sec.points.map((pt, pIdx) => (
+                                <li key={pIdx} className="leading-relaxed">
+                                  {pt}
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ))}
               </div>
             </section>
 
